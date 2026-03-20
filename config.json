@@ -1,0 +1,10 @@
+{
+  "origem": "C:/Users/wilso/Downloads",
+  "regras": {
+    "Documentos": [".pdf", ".docx", ".txt", ".xlsx"],
+    "Imagens": [".jpg", ".jpeg", ".png", ".gif", ".svg"],
+    "Compactados": [".zip", ".rar", ".tar", ".gz"],
+    "Executáveis": [".exe", ".msi"],
+    "Scripts": [".py", ".js", ".bat"]
+  }
+}
